@@ -1,0 +1,25 @@
+{
+  "requiredTags": [
+    "Owner",
+    "CostCentre",
+    "Service",
+    "Environment"
+  ],
+  "recommendedTags": [
+    "DataClassification",
+    "Criticality",
+    "SupportTeam"
+  ],
+  "exampleValues": {
+    "Environment": [
+      "dev",
+      "uat",
+      "prod"
+    ],
+    "DataClassification": [
+      "public",
+      "internal",
+      "confidential"
+    ]
+  }
+}

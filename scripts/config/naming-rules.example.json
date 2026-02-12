@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "resourceType": "Microsoft.Compute/virtualMachines",
+      "pattern": "^[A-Z]{3}VM[A-Z]{3}[A-Z]{3}\\d{3}$",
+      "exampleValid": "ABCVMAPPDEV001",
+      "notes": "Example pattern: org + VM + app + env + sequence"
+    },
+    {
+      "resourceType": "Microsoft.Network/routeTables",
+      "pattern": "^rt-[a-z0-9-]+-\\d{3}$",
+      "exampleValid": "rt-spoke-dmz-to-hub-001",
+      "notes": "Example: short, lower, hyphenated"
+    }
+  ]
+}

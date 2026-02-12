@@ -1,0 +1,18 @@
+{
+  "properties": {
+    "displayName": "Governance baseline: required tags (audit)",
+    "policyType": "Custom",
+    "description": "Baseline initiative for required tags in audit mode.",
+    "metadata": {
+      "category": "Governance"
+    },
+    "parameters": {},
+    "policyDefinitions": [
+      {
+        "policyDefinitionReferenceId": "require-tag-owner",
+        "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/00000000-0000-0000-0000-000000000000",
+        "parameters": {}
+      }
+    ]
+  }
+}

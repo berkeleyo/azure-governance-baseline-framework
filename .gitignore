@@ -1,0 +1,42 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.7z
+*.tar
+*.gz
+
+# PowerShell
+*.user
+*.suo
+*.cache
+*.tmp
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Azure / Bicep
+bin/
+obj/
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/

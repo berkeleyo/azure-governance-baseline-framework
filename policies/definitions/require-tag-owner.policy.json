@@ -1,0 +1,21 @@
+{
+  "properties": {
+    "displayName": "Require tag: Owner",
+    "policyType": "Custom",
+    "mode": "Indexed",
+    "description": "Audits resources missing the Owner tag.",
+    "metadata": {
+      "category": "Tags"
+    },
+    "parameters": {},
+    "policyRule": {
+      "if": {
+        "field": "tags['Owner']",
+        "exists": "false"
+      },
+      "then": {
+        "effect": "audit"
+      }
+    }
+  }
+}

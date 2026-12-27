@@ -2,7 +2,7 @@
 
 ![Redacted](https://img.shields.io/badge/Redacted-No%20secrets%20or%20identifiers-success?style=for-the-badge)
 
-Production-grade baseline for **Azure governance** across subscriptions:
+Reference baseline for **Azure governance** across subscriptions:
 - naming convention validation and reporting
 - tag baseline enforcement and drift detection
 - policy-as-code scaffolding (definitions, initiatives, assignments)
